@@ -1,0 +1,14 @@
+streamlit
+google-genai
+python-dotenv
+pypdf
+langchain
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+chromadb
+sentence-transformers
+numpy
+pandas
+sqlalchemy
+plotly

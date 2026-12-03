@@ -1,9 +1,18 @@
+# Environment variables (protect API keys)
 .env
 .env.*
+
+# Python environment
 .venv/
 venv/
 __pycache__/
 *.pyc
+
+# ChromaDB local storage
 chroma_db/
+
+# Local database files
 *.sqlite3
-.DS_Store
+
+# IDE files
+.vscode/
